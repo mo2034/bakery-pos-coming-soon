@@ -5,6 +5,77 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bakery POS - Coming Soon</title>
   <style>
+    :root {
+      --pink-bg: #db2777;
+      --text-color: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--pink-bg);
+      color: var(--text-color);
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .content h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      font-weight: 700;
+    }
+
+    .content p {
+      margin: 12px 0 0;
+      font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+      opacity: 0.95;
+    }
+
+    .date {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <main class="content">
+    <h1>🥐 Bakery POS</h1>
+    <p>Coming Soon...</p>
+  </main>
+
+  <div class="date" id="todayDate"></div>
+
+  <script>
+    const dateEl = document.getElementById("todayDate");
+    const today = new Date();
+    dateEl.textContent = today.toLocaleDateString("en-US", {
+      weekday: "long",
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bakery POS - Coming Soon</title>
+  <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html, body { height: 100%; }
     body {
